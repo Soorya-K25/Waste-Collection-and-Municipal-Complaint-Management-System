@@ -1,0 +1,14 @@
+# Compiled C program
+*.exe
+*.out
+a.out
+
+# Generated program data (keep sample files only if intentionally committed)
+complaints.txt
+assignments.txt
+report.txt
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
